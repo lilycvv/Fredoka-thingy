@@ -1,0 +1,11 @@
+{
+  "spec": 1,
+  "name": "Fredoka",
+  "previewText": "The quick brown fox jumps over the lazy dog",
+  "main": {
+    "ggsans-Normal": "https://raw.githubusercontent.com/google/fonts/main/ofl/fredoka/Fredoka%5Bwght%5D.ttf",
+    "ggsans-Medium": "https://raw.githubusercontent.com/google/fonts/main/ofl/fredoka/Fredoka%5Bwght%5D.ttf",
+    "ggsans-Semibold": "https://raw.githubusercontent.com/google/fonts/main/ofl/fredoka/Fredoka%5Bwght%5D.ttf",
+    "ggsans-Bold": "https://raw.githubusercontent.com/google/fonts/main/ofl/fredoka/Fredoka%5Bwght%5D.ttf"
+  }
+}
